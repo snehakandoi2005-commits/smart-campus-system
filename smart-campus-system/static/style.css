@@ -1,0 +1,115 @@
+body{
+    font-family: Arial;
+    background: #fff5f7;
+    margin:0;
+    padding:0;
+}
+
+.title{
+    text-align:center;
+    color:#d85b8d;
+    margin-top:40px;
+    font-size:50px;
+}
+
+.grid{
+    width:85%;
+
+    margin:auto;
+    margin-top:50px;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:30px;
+}
+
+.card{
+    background:white;
+
+    padding:40px;
+
+    text-align:center;
+
+    font-size:30px;
+
+    border-radius:20px;
+
+    text-decoration:none;
+
+    color:black;
+
+    box-shadow:0px 0px 10px lightgray;
+
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+
+    background:#ffe6f0;
+}
+.page{
+    width:80%;
+    margin:auto;
+    margin-top:50px;
+}
+
+.box{
+    background:white;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0px 0px 10px lightgray;
+
+    margin-top:20px;
+}
+
+input{
+    width:100%;
+
+    padding:12px;
+
+    margin-top:10px;
+    margin-bottom:20px;
+
+    border:1px solid gray;
+
+    border-radius:5px;
+}
+
+button{
+    padding:12px 20px;
+
+    background:#d85b8d;
+
+    color:white;
+
+    border:none;
+
+    border-radius:5px;
+
+    cursor:pointer;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table, th, td{
+    border:1px solid gray;
+}
+
+th{
+    background:#d85b8d;
+    color:white;
+}
+
+th, td{
+    padding:12px;
+}

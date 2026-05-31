@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Fee Calculator</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="page">
+
+<h1>💳 Student Fee Calculator</h1>
+
+<div class="box">
+
+<form method="POST">
+
+<label>Tuition Fee</label>
+
+<input
+type="number"
+name="tuition"
+required>
+
+<label>Hostel Fee</label>
+
+<input
+type="number"
+name="hostel"
+required>
+
+<label>Transport Fee</label>
+
+<input
+type="number"
+name="transport"
+required>
+
+<button type="submit">
+Calculate Total Fee
+</button>
+
+</form>
+
+{% if total %}
+
+<hr>
+
+<h2>Total Fee = ₹ {{ total }}</h2>
+
+{% endif %}
+
+</div>
+
+</div>
+
+</body>
+</html>

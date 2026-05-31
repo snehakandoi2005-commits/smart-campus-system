@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Registration</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="page">
+
+<h1>🎓 Student Registration & Grade Evaluation</h1>
+
+<div class="box">
+
+<form method="POST">
+
+<label>Student ID</label>
+<input
+type="text"
+name="student_id"
+placeholder="Enter ID"
+required>
+
+<label>Student Name</label>
+<input
+type="text"
+name="student_name"
+placeholder="Enter student name"
+required>
+
+<label>Age</label>
+<input
+type="number"
+name="age"
+placeholder="Enter age"
+required>
+
+<label>Department</label>
+<input
+type="text"
+name="department"
+placeholder="Enter department"
+required>
+
+<label>Exam Score</label>
+<input
+type="number"
+name="score"
+placeholder="Enter marks"
+required>
+
+<button type="submit">
+Calculate Grade
+</button>
+
+</form>
+
+{% if result %}
+
+<hr>
+
+<h2>Student Report</h2>
+
+<p><b>ID:</b> {{ result.id }}</p>
+
+<p><b>Name:</b> {{ result.name }}</p>
+
+<p><b>Age:</b> {{ result.age }}</p>
+
+<p><b>Department:</b> {{ result.department }}</p>
+
+<p><b>Score:</b> {{ result.score }}</p>
+
+<p><b>Grade:</b> {{ result.grade }}</p>
+
+<p><b>Remark:</b> {{ result.remark }}</p>
+
+{% endif %}
+
+</div>
+
+</div>
+
+</body>
+</html>

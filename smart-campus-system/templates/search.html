@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Search Student</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="page">
+
+<h1>🔍 Search Student</h1>
+
+<div class="box">
+
+<form method="POST">
+
+<input
+type="text"
+name="student_name"
+placeholder="Enter Student Name">
+
+<button type="submit">
+Search
+</button>
+
+</form>
+
+{% if result %}
+
+<h3>Name : {{ result.name }}</h3>
+
+<h3>Score : {{ result.score }}</h3>
+
+<h3>Grade : {{ result.grade }}</h3>
+
+{% endif %}
+
+</div>
+
+</div>
+
+</body>
+</html>

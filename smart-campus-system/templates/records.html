@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Records</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="page">
+
+<h1>📁 Student Records</h1>
+
+<div class="box">
+
+<table>
+
+<tr>
+    <th>Name</th>
+    <th>Score</th>
+    <th>Grade</th>
+</tr>
+
+{% for student in students %}
+
+<tr>
+
+<td>{{ student.name }}</td>
+
+<td>{{ student.score }}</td>
+
+<td>{{ student.grade }}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+</div>
+
+</div>
+
+</body>
+</html>
